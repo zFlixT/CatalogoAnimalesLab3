@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F8">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Catálogo Digital de Especies Animales"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#1F2937"
+            android:gravity="center"
+            android:paddingBottom="20dp" />
+
+        <!-- Animal 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="18dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/leon"
+                android:scaleType="centerCrop"
+                android:contentDescription="Imagen de león" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="León Africano"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#111827"
+                android:paddingTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sexo: Macho"
+                android:textSize="16sp"
+                android:textColor="#374151"
+                android:paddingTop="6dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hábitat: Vive principalmente en sabanas, pastizales y zonas abiertas de África."
+                android:textSize="16sp"
+                android:textColor="#4B5563"
+                android:paddingTop="6dp" />
+        </LinearLayout>
+
+        <!-- Animal 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="18dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/guacamaya"
+                android:scaleType="centerCrop"
+                android:contentDescription="Imagen de guacamaya" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Guacamaya Roja"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#111827"
+                android:paddingTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sexo: Hembra"
+                android:textSize="16sp"
+                android:textColor="#374151"
+                android:paddingTop="6dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hábitat: Habita en selvas tropicales, bosques húmedos y zonas arboladas."
+                android:textSize="16sp"
+                android:textColor="#4B5563"
+                android:paddingTop="6dp" />
+        </LinearLayout>
+
+        <!-- Animal 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/card_background"
+            android:padding="16dp"
+            android:layout_marginBottom="18dp">
+
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="200dp"
+                android:src="@drawable/tortuga"
+                android:scaleType="centerCrop"
+                android:contentDescription="Imagen de tortuga marina" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Tortuga Marina"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="#111827"
+                android:paddingTop="12dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sexo: Hembra"
+                android:textSize="16sp"
+                android:textColor="#374151"
+                android:paddingTop="6dp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Hábitat: Vive en océanos tropicales y subtropicales, especialmente cerca de arrecifes y costas."
+                android:textSize="16sp"
+                android:textColor="#4B5563"
+                android:paddingTop="6dp" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
